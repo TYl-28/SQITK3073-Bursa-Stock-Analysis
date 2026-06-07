@@ -122,3 +122,8 @@ plt.xticks(rotation=45)
 plt.tight_layout()
 plt.savefig("return_percentage_comparison.png", dpi=300)
 plt.show()
+
+df.to_csv("bursa_stock_analysis_result.csv", index=False)
+portfolio_summary.to_csv("portfolio_summary.csv", index=False)
+
+print("\nCSV files saved successfully.")
